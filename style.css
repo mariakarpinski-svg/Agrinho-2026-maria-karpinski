@@ -1,0 +1,175 @@
+/* Configurações Gerais e Cores */
+:root {
+    --verde-escuro: #2c5e3b;
+    --verde-claro: #8fbc8f;
+    --terra: #8b5a2b;
+    --fundo: #f4f7f5;
+    --texto: #333333;
+    --branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, var(--verde-escuro), var(--terra));
+    color: var(--branco);
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 5px solid var(--verde-claro);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Conteúdo Principal e Cards */
+main {
+    margin-top: 20px;
+}
+
+.card {
+    background-color: var(--branco);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: var(--verde-escuro);
+    margin-bottom: 15px;
+    border-left: 5px solid var(--terra);
+    padding-left: 10px;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+/* Alertas e Destaques */
+.alerta {
+    background-color: #ffebe6;
+    border-left: 4px solid #ff5a36;
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+.destaque {
+    background-color: #f0f7f1;
+    border: 1px solid var(--verde-claro);
+    text-align: center;
+}
+
+/* Layout dos dados do IBGE */
+.contador-container {
+    display: flex;
+    justify-content: space-around;
+    margin: 25px 0;
+}
+
+.dado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.numero {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: var(--terra);
+}
+
+.legenda {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Botões e Interatividade */
+.btn {
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--terra);
+}
+
+.oculto {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: var(--branco);
+    border-radius: 5px;
+    color: var(--verde-escuro);
+    animation: fadeIn 0.5s ease forwards;
+}
+
+/* Conclusão e Citações */
+.conclusao blockquote {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--terra);
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #222;
+    color: #bbb;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+/* Animação simples para o JS */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsividade para Celulares */
+@media (max-width: 600px) {
+    .contador-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    header h1 {
+        font-size: 2rem;
+    }
+}
